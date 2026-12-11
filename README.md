@@ -21,16 +21,16 @@
 ---
 
 ### Lo que hago
-- 📱 Apps de celular que funcionan sin internet
-- ⚙️ Programas que hacen el trabajo repetitivo
-- 📊 Reportes que se envían solos
-- 📦 Inventario con escaneo y foto
+-  Apps de celular que funcionan sin internet
+-  Programas que hacen el trabajo repetitivo
+-  Reportes que se envían solos
+-  Inventario con escaneo y foto
 
 Trabajé en almacén, despacho y soporte técnico, así que sé dónde se pierde el tiempo. Hoy lo resuelvo programando y con inteligencia artificial.
 
 ### Mira mi trabajo
-- 🧭 **[Mi portafolio](https://mi-portafolio-ebon-chi.vercel.app/?desde=github)**: quién soy y mi recorrido.
-- 🛠️ **[Mis proyectos](https://mi-proyectos.vercel.app/?desde=github)**: casos reales, apps y cómo puedo ayudar a tu negocio.
-- 💬 **[Escríbeme por WhatsApp](https://wa.me/51935078110?text=Hola%20Ever%2C%20vi%20tu%20GitHub%20y%20quiero%20conversar.)**
+-  **[Mi portafolio](https://mi-portafolio-ebon-chi.vercel.app/?desde=github)**: quién soy y mi recorrido.
+-  **[Mis proyectos](https://mi-proyectos.vercel.app/?desde=github)**: casos reales, apps y cómo puedo ayudar a tu negocio.
+-  **[Escríbeme por WhatsApp](https://wa.me/51935078110?text=Hola%20Ever%2C%20vi%20tu%20GitHub%20y%20quiero%20conversar.)**
 
 <sub>Python · FastAPI · PHP · MySQL · SQLite · Flutter · APIs · IA</sub>
