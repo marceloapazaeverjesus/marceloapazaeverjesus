@@ -2,10 +2,10 @@
   <a href="https://mi-portafolio-ebon-chi.vercel.app/?desde=github" title="Abrir mi portafolio">
     <img src="portafolio-vista.jpg" alt="Vista de mi portafolio: Ever Marcelo, Ingeniero de Sistemas, con el almacén animado donde una IA ordena la logística" width="100%">
   </a>
-  <br><sub>👆 Toca la imagen para abrir mi portafolio (es interactivo)</sub>
+  <br><sub> Toca la imagen para abrir mi portafolio</sub>
 </p>
 
-<h1 align="center">Hola, soy Ever Marcelo 👋</h1>
+<h1 align="center">Hola, soy Ever Marcelo </h1>
 
 <p align="center">
   <strong>Ingeniero de Sistemas e Informática · Lima, Perú</strong><br>
