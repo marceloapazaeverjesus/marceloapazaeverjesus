@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mi-portafolio-ebon-chi.vercel.app/?desde=github" title="Abrir mi portafolio">
-    <img src="portafolio-vista.jpg" alt="Vista de mi portafolio: Ever Marcelo, Ingeniero de Sistemas, con el almacén animado donde una IA ordena la logística" width="100%">
+    <img src="portafolio-vista.jpg" alt="Vista de mi portafolio: Ever Marcelo, Ingeniero de Sistemas, con el almacén animado donde una IA automatiza los procesos" width="100%">
   </a>
   <br><sub> Toca la imagen para abrir mi portafolio</sub>
 </p>
@@ -9,7 +9,7 @@
 
 <p align="center">
   <strong>Ingeniero de Sistemas e Informática · Lima, Perú</strong><br>
-  Programo para que tu logística se ordene sola.
+  Automatizo y mejoro los procesos de tu negocio.
 </p>
 
 <p align="center">
